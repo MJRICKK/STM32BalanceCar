@@ -1,0 +1,63 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "CMake: Configure 370",
+      "type": "shell",
+      "command": "cmake",
+      "args": ["--preset", "debug-370"],
+      "problemMatcher": []
+    },
+    {
+      "label": "CMake: Build 370",
+      "type": "shell",
+      "command": "cmake",
+      "args": ["--build", "--preset", "build-370"],
+      "dependsOn": "CMake: Configure 370",
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": ["$gcc"]
+    },
+    {
+      "label": "CMake: Build 520",
+      "type": "shell",
+      "command": "cmake",
+      "args": ["--build", "--preset", "build-520"],
+      "dependsOn": "CMake: Configure 520",
+      "problemMatcher": ["$gcc"]
+    },
+    {
+      "label": "CMake: Configure 520",
+      "type": "shell",
+      "command": "cmake",
+      "args": ["--preset", "debug-520"],
+      "problemMatcher": []
+    },
+    {
+      "label": "Flash: ST-LINK 370",
+      "type": "shell",
+      "command": "D:/STM32/STM32CubeCLT/STM32CubeCLT_1.23.0/STM32CubeProgrammer/bin/STM32_Programmer_CLI.exe",
+      "args": [
+        "-c", "port=SWD",
+        "-w", "${workspaceFolder}/build/debug-370/STM32_BalanceCar_370.hex",
+        "-v", "-rst"
+      ],
+      "dependsOn": "CMake: Build 370",
+      "problemMatcher": []
+    },
+    {
+      "label": "Flash: ST-LINK 520",
+      "type": "shell",
+      "command": "D:/STM32/STM32CubeCLT/STM32CubeCLT_1.23.0/STM32CubeProgrammer/bin/STM32_Programmer_CLI.exe",
+      "args": [
+        "-c", "port=SWD",
+        "-w", "${workspaceFolder}/build/debug-520/STM32_BalanceCar_520.hex",
+        "-v", "-rst"
+      ],
+      "dependsOn": "CMake: Build 520",
+      "problemMatcher": []
+    }
+  ]
+}

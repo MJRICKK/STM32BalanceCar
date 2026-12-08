@@ -1,0 +1,37 @@
+{
+  "version": 6,
+  "configurePresets": [
+    {
+      "name": "debug-370",
+      "displayName": "STM32 Debug (370)",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/debug-370",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug",
+        "CMAKE_TOOLCHAIN_FILE": "${sourceDir}/cmake/gcc-arm-none-eabi.cmake",
+        "CAR_VARIANT": "370"
+      }
+    },
+    {
+      "name": "debug-520",
+      "displayName": "STM32 Debug (520)",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/debug-520",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug",
+        "CMAKE_TOOLCHAIN_FILE": "${sourceDir}/cmake/gcc-arm-none-eabi.cmake",
+        "CAR_VARIANT": "520"
+      }
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "build-370",
+      "configurePreset": "debug-370"
+    },
+    {
+      "name": "build-520",
+      "configurePreset": "debug-520"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+Build date: 2026-12-09
+MCU: STM32F103C8T6
+HAL package: STM32Cube FW_F1 V1.8.7
+Toolchain: Arm GNU Toolchain 14.3.1 (STM32CubeCLT 1.23.0)
+CMake generator: Ninja
+Target architecture: Cortex-M3, Thumb, soft-float
+Compiler flags: -O2 -g3 -ffunction-sections -fdata-sections
+
+370 build:
+  source variant: CAR_VARIANT=370
+  Flash used: 36792 B / 65536 B (56.14%)
+  RAM used: 2576 B / 20480 B (12.58%)
+  ELF: STM32_BalanceCar_370
+  HEX: STM32_BalanceCar_370.hex
+  BIN: STM32_BalanceCar_370.bin
+
+520 build:
+  source variant: CAR_VARIANT=520
+  Flash used: 36816 B / 65536 B (56.18%)
+  RAM used: 2576 B / 20480 B (12.58%)
+  ELF: STM32_BalanceCar_520
+  HEX: STM32_BalanceCar_520.hex
+  BIN: STM32_BalanceCar_520.bin
+
+Linker notices about newlib _read/_write/_close/_lseek are expected for
+nosys.specs and do not affect the two successful firmware builds.

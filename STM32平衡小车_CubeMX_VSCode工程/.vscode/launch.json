@@ -1,0 +1,35 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug STM32 370",
+      "type": "cortex-debug",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/debug-370/STM32_BalanceCar_370",
+      "servertype": "stutil",
+      "serverpath": "D:/STM32/STM32CubeCLT/STM32CubeCLT_1.23.0/STLink-gdb-server/bin/ST-LINK_gdbserver.exe",
+      "gdbPath": "D:/STM32/STM32CubeCLT/STM32CubeCLT_1.23.0/GNU-tools-for-STM32/bin/arm-none-eabi-gdb.exe",
+      "device": "STM32F103C8",
+      "interface": "swd",
+      "runToEntryPoint": "main",
+      "svdFile": "D:/STM32/STM32CubeCLT/STM32CubeCLT_1.23.0/STMicroelectronics_CMSIS_SVD/STM32F103.svd",
+      "preLaunchTask": "CMake: Build 370"
+    },
+    {
+      "name": "Debug STM32 520",
+      "type": "cortex-debug",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "executable": "${workspaceFolder}/build/debug-520/STM32_BalanceCar_520",
+      "servertype": "stutil",
+      "serverpath": "D:/STM32/STM32CubeCLT/STM32CubeCLT_1.23.0/STLink-gdb-server/bin/ST-LINK_gdbserver.exe",
+      "gdbPath": "D:/STM32/STM32CubeCLT/STM32CubeCLT_1.23.0/GNU-tools-for-STM32/bin/arm-none-eabi-gdb.exe",
+      "device": "STM32F103C8",
+      "interface": "swd",
+      "runToEntryPoint": "main",
+      "svdFile": "D:/STM32/STM32CubeCLT/STM32CubeCLT_1.23.0/STMicroelectronics_CMSIS_SVD/STM32F103.svd",
+      "preLaunchTask": "CMake: Build 520"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "configurations": [
+    {
+      "name": "STM32F103C8",
+      "compilerPath": "arm-none-eabi-gcc",
+      "cStandard": "c11",
+      "intelliSenseMode": "gcc-arm",
+      "includePath": [
+        "${workspaceFolder}/Core/Inc",
+        "${workspaceFolder}/BSP/Inc",
+        "${workspaceFolder}/ThirdParty/InvenSense",
+        "${workspaceFolder}/Drivers/STM32F1xx_HAL_Driver/Inc",
+        "${workspaceFolder}/Drivers/CMSIS/Device/ST/STM32F1xx/Include",
+        "${workspaceFolder}/Drivers/CMSIS/Include"
+      ],
+      "defines": [
+        "USE_HAL_DRIVER",
+        "STM32F103xB",
+        "CAR_VARIANT=370"
+      ]
+    }
+  ],
+  "version": 4
+}
